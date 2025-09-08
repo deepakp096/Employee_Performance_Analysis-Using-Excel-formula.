@@ -1,0 +1,23 @@
+// Below are the few question which i have attempted on this data, If you have any more insights, feel free to add up. Thanks for checking.//
+
+
++----------------------------+----------------------------------------------------------------------------------------+
+| Section                    | Question                                                                |
++----------------------------+----------------------------------------------------------------------------------------+
+| 🔹 Employee & Compensation Analysis                                                                                |
+|                            | 1) Find the top 5 employees with the highest compensation (Salary + Bonus).           |
+|                            | 2) Which department has the highest average salary?                                   |
+|                            | 3) Return the employee who joined the earliest in the IT department.                  |
+|                            | 4) Find the Finance employee who has the lowest compensation in 2021.                 |
++----------------------------+----------------------------------------------------------------------------------------+
+| 🔹 Sales Performance                                                                                               |
+|                            | 5) Which employee generated the highest total sales across all four quarters?         |
+|                            | 6) Find the department with the highest average sales per employee.                   |
+|                            | 7) Identify the top 3 employees with the largest growth between Q1 and Q4.            |
++----------------------------+----------------------------------------------------------------------------------------+
+| 🔹 Training & Projects                                                                                            |
+|                            | 8) Which employee completed the maximum number of projects in 2022?                   |
+|                            | 9) Find the employee who received the lowest training hours but achieved              |
+|                            |  compensation above 90,000.                                                           |
+|                            | 10) Which department has the highest average training hours per employee?             |
++----------------------------+----------------------------------------------------------------------------------------+
