@@ -1,49 +1,2224 @@
-/ Answer 1 /
-------------+----------+------------+
-| Row Labels	| Sum of Compensation |
-| Rajesh	    | 1321565             |
-| Krishna	    | 1306303             |
-| Ria	        | 1187010             |
-| Neha	      | 1179122             |
-| Harsh	      | 1125619             |
-----------+-----------+-------------+
+<
 
-/ Answer 2 /
-------------------+--------------------+--------------------+-------------------+
-=INDEX(Sheet1!$C$2:$C$551, MATCH(MAX(Sheet1!$G$2:$G$551), Sheet1!$G2:$G551, 0))
+										
+										
+Row Labels	Count of full_name									
+East	133									
+North	147							Row Labels	Count of full_name	
+South	120							Finance	147	
+West	150							HR	144	
+Grand Total	550							IT	133	
+								Sales	126	
+								Grand Total	550	
+										
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Average of Salary									
+Finance	61293									
+HR	62435									
+IT	63612									
+Sales	61488									
+Grand Total	62197									
+										
+										
+										
+										
+										
+										
+										
+										
+										
+							Sum of Q1 Sales	Sum of Q2 Sales	Sum of Q3 Sales	Sum of Q4 Sales
+Row Labels	Sum of Compensation						7717271.00	8366417.00	8756159.00	9290644.00
+AnanyaKhanna	87948.00									
+AmitSingh	88185.00									
+RiaJoshi	88381.00									
+PriyaNair	88508.00						Quarter	Sales		
+KaranIyer	88521.00						Q1	₹ 77,17,271		
+Grand Total	441543.00						Q2	₹ 83,66,417		
+							Q3	₹ 87,56,159		
+							Q4	₹ 92,90,644		
+										
+										
+										
+										
+										
+Row Labels	Sum of Training Hours	Average of Training Hours2								
+Finance	3905.00	26.56								
+HR	3396.00	23.58								
+IT	3394.00	25.52								
+Sales	3074.00	24.40								
+Grand Total	13769.00	25.03								
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Projects Completed									
+Finance	796.00									
+HR	722.00									
+IT	646.00									
+Sales	658.00									
+Grand Total	2822.00									
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Count of full_name									
+2019	109									
+2020	111									
+2021	115									
+2022	99									
+2023	116									
+Grand Total	550									
+										
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Total_Sales(A1+q2+q3+q4….)									
+Finance	8985420.00									
+HR	8998203.00									
+IT	8281695.00									
+Sales	7865173.00									
+Grand Total	34130491.00									
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Compensation	Sum of Total_Sales(A1+q2+q3+q4….)								
+PriyaNair	88508	83440								
+SunitaSharma	87656	80651								
+MohitChatterjee	87932	73591								
+RiaRastogi	87236	72738								
+KaranIyer	88521	71574								
+AnanyaKhanna	87948	70663								
+KabirSharma	87304	69443								
+NehaGupta	87629	69242								
+DivyaReddy	86185	67682								
+DivyaGupta	87879	66704								
+PriyaJoshi	85852	65324								
+SwatiChatterjee	86087	63823								
+HarshGupta	86684	63093								
+RohanMalhotra	86644	62847								
+AmitSingh	88185	62721								
+VikasKapoor	86167	59118								
+RiaJoshi	88381	58474								
+ShivamReddy	85865	58343								
+AkashThakur	86921	53764								
+KaranGupta	86624	52636								
+Grand Total	1744208	1325871								
+										
+										
+Department	(All)									
+										
+Row Labels	Sum of Salary									
+3.00	4231636									
+2.00	4246284									
+7.00	4783877									
+8.00	5098961									
+5.00	5193137									
+4.00	5234471									
+6.00	5420247									
+Grand Total	34208613									
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Total_Sales(A1+q2+q3+q4….)									
+40.00	1074503.00									
+39.00	998920.00									
+38.00	925371.00									
+37.00	947245.00									
+36.00	984979.00									
+35.00	1006264.00									
+34.00	1161263.00									
+33.00	873426.00									
+32.00	1391120.00									
+31.00	1320643.00									
+30.00	1753232.00									
+29.00	1127536.00									
+28.00	982284.00									
+27.00	1021346.00									
+26.00	830898.00									
+25.00	947058.00									
+24.00	1487463.00									
+23.00	957232.00									
+22.00	1292412.00									
+21.00	1227409.00									
+20.00	896697.00									
+19.00	1014800.00									
+18.00	925044.00									
+17.00	1475079.00									
+16.00	1099694.00									
+15.00	1368230.00									
+14.00	1189076.00									
+13.00	1465128.00									
+12.00	1260649.00									
+11.00	363936.00									
+10.00	761554.00									
+Grand Total	34130491.00									
+										
+										
+	Row Labels	Sum of Projects Completed	Sum of Salary							
+	AaravAhuja	3.00	75840							
+	AaravBanerjee	7.00	66821							
+	AaravBose	2.00	54388							
+	AaravChatterjee	2.00	47448							
+	AaravGupta	5.00	66491							
+	AaravJoshi	5.00	45835							
+	AaravKapoor	8.00	59194							
+	AaravKhanna	7.00	58048							
+	AaravMalhotra	5.00	61306							
+	AaravMehta	8.00	61962							
+	AaravNair	2.00	63539							
+	AaravReddy	2.00	50554							
+	AaravSharma	7.00	73220							
+	AaravThakur	4.00	64070							
+	AdityaAhuja	3.00	75853							
+	AdityaBanerjee	6.00	76162							
+	AdityaIyer	3.00	45418							
+	AdityaMalhotra	5.00	53541							
+	AdityaNair	8.00	53801							
+	AdityaPatel	2.00	45358							
+	AdityaReddy	6.00	49906							
+	AdityaSharma	7.00	64234							
+	AdityaSingh	6.00	63012							
+	AdityaThakur	6.00	66373							
+	AdityaVerma	5.00	69659							
+	AkashAhuja	6.00	63369							
+	AkashGupta	6.00	51263							
+	AkashIyer	4.00	62996							
+	AkashJoshi	4.00	68012							
+	AkashKhanna	5.00	75837							
+	AkashMalhotra	8.00	61353							
+	AkashNair	2.00	65246							
+	AkashReddy	3.00	53893							
+	AkashThakur	7.00	77218							
+	AkashVerma	4.00	64361							
+	AmitChatterjee	3.00	69718							
+	AmitGupta	2.00	53402							
+	AmitIyer	6.00	67853							
+	AmitJoshi	2.00	66089							
+	AmitKhanna	8.00	56393							
+	AmitMalhotra	7.00	69855							
+	AmitMehta	5.00	53318							
+	AmitMenon	6.00	50365							
+	AmitNair	6.00	74264							
+	AmitPatel	5.00	78901							
+	AmitRastogi	8.00	75343							
+	AmitReddy	6.00	46952							
+	AmitSharma	8.00	63783							
+	AmitSingh	5.00	78483							
+	AmitVerma	3.00	58018							
+	AnanyaAhuja	5.00	58402							
+	AnanyaBanerjee	4.00	79757							
+	AnanyaBose	7.00	74714							
+	AnanyaChatterjee	2.00	74041							
+	AnanyaIyer	8.00	52484							
+	AnanyaKapoor	6.00	45730							
+	AnanyaKhanna	4.00	78522							
+	AnanyaMalhotra	7.00	64375							
+	AnanyaMehta	4.00	71926							
+	AnanyaMenon	5.00	52835							
+	AnanyaPatel	2.00	74014							
+	AnanyaRastogi	7.00	50550							
+	AnanyaSingh	8.00	49496							
+	AnanyaVerma	8.00	58342							
+	AnjaliAhuja	3.00	74533							
+	AnjaliBanerjee	8.00	63535							
+	AnjaliBose	2.00	69603							
+	AnjaliIyer	7.00	69887							
+	AnjaliJoshi	5.00	53879							
+	AnjaliKapoor	7.00	60473							
+	AnjaliKhanna	2.00	75426							
+	AnjaliMenon	2.00	63634							
+	AnjaliReddy	4.00	79802							
+	AnjaliSharma	6.00	60010							
+	AnjaliSingh	5.00	55039							
+	AnjaliThakur	8.00	56696							
+	ArjunBose	3.00	62589							
+	ArjunChatterjee	3.00	60897							
+	ArjunKapoor	7.00	63080							
+	ArjunMalhotra	6.00	55868							
+	ArjunMehta	3.00	53649							
+	ArjunNair	6.00	58171							
+	ArjunPatel	8.00	60749							
+	ArjunReddy	3.00	74156							
+	ArjunSingh	4.00	57556							
+	ArjunThakur	3.00	46359							
+	ArjunVerma	6.00	54492							
+	AryanBanerjee	6.00	70289							
+	AryanIyer	8.00	71362							
+	AryanKhanna	2.00	64753							
+	AryanMenon	5.00	62241							
+	AryanNair	7.00	77125							
+	AryanPatel	3.00	59322							
+	AryanRastogi	3.00	58969							
+	AryanReddy	2.00	54172							
+	AryanSharma	8.00	48525							
+	AryanSingh	8.00	76246							
+	AryanVerma	5.00	53273							
+	DeepakBose	3.00	55312							
+	DeepakGupta	6.00	58766							
+	DeepakIyer	4.00	55649							
+	DeepakJoshi	2.00	69283							
+	DeepakKhanna	8.00	54800							
+	DeepakMalhotra	4.00	76230							
+	DeepakNair	5.00	70292							
+	DeepakRastogi	6.00	60674							
+	DeepakSingh	8.00	45752							
+	DeepakThakur	6.00	62988							
+	DeepakVerma	7.00	63338							
+	DivyaAhuja	2.00	79257							
+	DivyaBanerjee	8.00	64846							
+	DivyaBose	2.00	76444							
+	DivyaChatterjee	6.00	63264							
+	DivyaGupta	7.00	78856							
+	DivyaIyer	5.00	47550							
+	DivyaJoshi	2.00	61491							
+	DivyaKapoor	4.00	76565							
+	DivyaKhanna	5.00	46315							
+	DivyaMehta	8.00	74268							
+	DivyaNair	7.00	45102							
+	DivyaPatel	5.00	56641							
+	DivyaReddy	8.00	79770							
+	DivyaThakur	5.00	59607							
+	DivyaVerma	3.00	60297							
+	HarshAhuja	3.00	70925							
+	HarshChatterjee	4.00	54107							
+	HarshGupta	2.00	78459							
+	HarshJoshi	7.00	57721							
+	HarshKhanna	3.00	75344							
+	HarshMalhotra	7.00	58505							
+	HarshMehta	4.00	53800							
+	HarshMenon	3.00	66654							
+	HarshNair	2.00	60979							
+	HarshPatel	7.00	58467							
+	HarshRastogi	6.00	77382							
+	HarshReddy	8.00	52959							
+	HarshSharma	4.00	76667							
+	HarshSingh	4.00	56353							
+	HarshThakur	3.00	70223							
+	HarshVerma	5.00	56329							
+	IshaanAhuja	5.00	70998							
+	IshaanBanerjee	2.00	47036							
+	IshaanBose	2.00	59733							
+	IshaanChatterjee	7.00	70928							
+	IshaanGupta	6.00	56510							
+	IshaanIyer	4.00	72028							
+	IshaanJoshi	3.00	67945							
+	IshaanPatel	7.00	50569							
+	IshaanRastogi	7.00	49949							
+	IshaanSharma	6.00	78046							
+	IshaanSingh	4.00	61644							
+	IshaanThakur	4.00	45551							
+	IshaanVerma	5.00	76734							
+	KabirBanerjee	6.00	74395							
+	KabirBose	5.00	62058							
+	KabirChatterjee	7.00	67126							
+	KabirGupta	2.00	48783							
+	KabirIyer	6.00	69847							
+	KabirJoshi	4.00	52610							
+	KabirKhanna	5.00	45284							
+	KabirMalhotra	7.00	69504							
+	KabirNair	5.00	62623							
+	KabirPatel	7.00	69565							
+	KabirReddy	5.00	65343							
+	KabirSharma	7.00	79019							
+	KabirThakur	2.00	60785							
+	KabirVerma	7.00	73210							
+	KaranBanerjee	4.00	68283							
+	KaranChatterjee	7.00	61719							
+	KaranGupta	7.00	79696							
+	KaranIyer	5.00	79193							
+	KaranJoshi	8.00	45386							
+	KaranKapoor	5.00	58813							
+	KaranKhanna	7.00	62391							
+	KaranMalhotra	5.00	67646							
+	KaranMehta	4.00	54740							
+	KaranPatel	6.00	75962							
+	KaranRastogi	8.00	72313							
+	KaranReddy	6.00	65875							
+	KaranVerma	7.00	56919							
+	KrishnaAhuja	8.00	54705							
+	KrishnaBanerjee	4.00	65682							
+	KrishnaBose	7.00	71922							
+	KrishnaChatterjee	6.00	61049							
+	KrishnaGupta	5.00	54599							
+	KrishnaIyer	2.00	50011							
+	KrishnaJoshi	5.00	76248							
+	KrishnaKapoor	4.00	64962							
+	KrishnaKhanna	7.00	58557							
+	KrishnaMalhotra	8.00	46026							
+	KrishnaMehta	6.00	62822							
+	KrishnaMenon	7.00	59380							
+	KrishnaNair	8.00	48282							
+	KrishnaPatel	2.00	66305							
+	KrishnaRastogi	8.00	66532							
+	KrishnaReddy	5.00	78816							
+	KrishnaSharma	4.00	79501							
+	KrishnaThakur	3.00	62223							
+	KrishnaVerma	6.00	47996							
+	ManishAhuja	8.00	48664							
+	ManishBanerjee	7.00	76010							
+	ManishBose	8.00	47775							
+	ManishChatterjee	3.00	65380							
+	ManishGupta	4.00	63421							
+	ManishIyer	8.00	76170							
+	ManishKhanna	7.00	75996							
+	ManishMalhotra	8.00	63957							
+	ManishNair	5.00	72465							
+	ManishReddy	4.00	61155							
+	ManishSharma	5.00	74593							
+	ManishSingh	6.00	65254							
+	ManishThakur	7.00	47117							
+	MeeraAhuja	3.00	59341							
+	MeeraBanerjee	4.00	52506							
+	MeeraBose	5.00	55318							
+	MeeraChatterjee	7.00	49793							
+	MeeraGupta	4.00	71794							
+	MeeraIyer	6.00	62986							
+	MeeraJoshi	4.00	65840							
+	MeeraKapoor	4.00	72301							
+	MeeraKhanna	8.00	69712							
+	MeeraPatel	8.00	73151							
+	MeeraRastogi	5.00	63049							
+	MeeraSharma	8.00	50139							
+	MeeraSingh	4.00	56350							
+	MeeraThakur	5.00	74987							
+	MeeraVerma	4.00	52401							
+	MohitBanerjee	6.00	49144							
+	MohitBose	5.00	67122							
+	MohitChatterjee	5.00	79475							
+	MohitIyer	2.00	54720							
+	MohitKapoor	3.00	61447							
+	MohitMehta	8.00	79981							
+	MohitMenon	3.00	69464							
+	MohitNair	6.00	67535							
+	MohitPatel	3.00	45923							
+	MohitSingh	8.00	65535							
+	MohitVerma	3.00	70082							
+	NehaAhuja	5.00	63914							
+	NehaBanerjee	8.00	75450							
+	NehaBose	5.00	68971							
+	NehaChatterjee	6.00	56308							
+	NehaGupta	2.00	77913							
+	NehaIyer	4.00	76325							
+	NehaKapoor	6.00	56514							
+	NehaKhanna	2.00	77595							
+	NehaMehta	3.00	61951							
+	NehaMenon	4.00	54447							
+	NehaNair	7.00	72193							
+	NehaPatel	5.00	52202							
+	NehaRastogi	4.00	51225							
+	NehaReddy	6.00	47691							
+	NehaSharma	5.00	53480							
+	NehaThakur	3.00	64043							
+	NehaVerma	3.00	53837							
+	NikhilAhuja	4.00	58370							
+	NikhilBanerjee	3.00	62226							
+	NikhilBose	4.00	55614							
+	NikhilGupta	3.00	65274							
+	NikhilIyer	4.00	58464							
+	NikhilJoshi	5.00	76407							
+	NikhilKapoor	8.00	45545							
+	NikhilKhanna	6.00	60152							
+	NikhilMalhotra	2.00	57280							
+	NikhilMehta	2.00	54691							
+	NikhilMenon	6.00	60962							
+	NikhilNair	4.00	74524							
+	NikhilPatel	8.00	51311							
+	NikhilRastogi	5.00	55196							
+	NikhilSharma	6.00	69409							
+	NikhilSingh	2.00	73620							
+	NishaAhuja	3.00	62634							
+	NishaBanerjee	3.00	70814							
+	NishaBose	4.00	68563							
+	NishaChatterjee	4.00	59098							
+	NishaGupta	4.00	63132							
+	NishaIyer	4.00	62527							
+	NishaJoshi	8.00	70339							
+	NishaKhanna	2.00	65021							
+	NishaPatel	4.00	51489							
+	NishaRastogi	4.00	71144							
+	NishaReddy	7.00	57252							
+	NishaSharma	3.00	77035							
+	NishaVerma	6.00	65611							
+	PayalAhuja	2.00	69970							
+	PayalBanerjee	6.00	46689							
+	PayalChatterjee	7.00	63105							
+	PayalGupta	3.00	54268							
+	PayalJoshi	8.00	46686							
+	PayalKapoor	2.00	69846							
+	PayalMehta	3.00	76393							
+	PayalMenon	4.00	68394							
+	PayalNair	2.00	53558							
+	PayalPatel	6.00	45250							
+	PayalRastogi	8.00	78127							
+	PayalReddy	6.00	47772							
+	PayalSingh	2.00	72238							
+	PayalThakur	2.00	51977							
+	PoojaBanerjee	8.00	70278							
+	PoojaBose	2.00	70771							
+	PoojaChatterjee	2.00	59280							
+	PoojaGupta	7.00	74819							
+	PoojaJoshi	7.00	75672							
+	PoojaKapoor	7.00	76481							
+	PoojaKhanna	6.00	75947							
+	PoojaMalhotra	5.00	70430							
+	PoojaPatel	5.00	46067							
+	PoojaRastogi	8.00	49425							
+	PoojaReddy	6.00	49486							
+	PoojaSharma	7.00	48550							
+	PoojaSingh	2.00	64427							
+	PoojaThakur	6.00	69311							
+	PreetiAhuja	3.00	74439							
+	PreetiBanerjee	3.00	73028							
+	PreetiBose	4.00	55772							
+	PreetiChatterjee	8.00	74223							
+	PreetiGupta	8.00	67461							
+	PreetiIyer	6.00	73992							
+	PreetiJoshi	5.00	65854							
+	PreetiKapoor	3.00	66532							
+	PreetiKhanna	4.00	55418							
+	PreetiMalhotra	5.00	61772							
+	PreetiMehta	6.00	55484							
+	PreetiNair	5.00	56894							
+	PreetiPatel	5.00	58774							
+	PreetiSharma	6.00	49453							
+	PriyaAhuja	7.00	64555							
+	PriyaBanerjee	7.00	53272							
+	PriyaBose	2.00	58242							
+	PriyaGupta	3.00	61268							
+	PriyaIyer	5.00	48451							
+	PriyaJoshi	3.00	79261							
+	PriyaKapoor	8.00	70469							
+	PriyaMehta	4.00	65310							
+	PriyaMenon	6.00	68726							
+	PriyaNair	3.00	79356							
+	PriyaRastogi	3.00	64894							
+	PriyaReddy	7.00	55901							
+	PriyaSharma	4.00	71438							
+	PriyaVerma	2.00	60080							
+	RahulAhuja	4.00	61223							
+	RahulChatterjee	5.00	75863							
+	RahulGupta	3.00	56416							
+	RahulIyer	7.00	51385							
+	RahulKhanna	4.00	56215							
+	RahulMalhotra	4.00	51982							
+	RahulMehta	7.00	55736							
+	RahulPatel	7.00	53504							
+	RahulRastogi	6.00	75241							
+	RahulReddy	2.00	62343							
+	RahulSingh	8.00	71175							
+	RajeshAhuja	5.00	54232							
+	RajeshBanerjee	6.00	73716							
+	RajeshBose	4.00	68674							
+	RajeshChatterjee	2.00	60938							
+	RajeshGupta	8.00	61026							
+	RajeshIyer	5.00	76703							
+	RajeshJoshi	3.00	68467							
+	RajeshKapoor	8.00	49862							
+	RajeshKhanna	4.00	62079							
+	RajeshMehta	7.00	48000							
+	RajeshMenon	4.00	73969							
+	RajeshNair	6.00	50175							
+	RajeshPatel	2.00	69472							
+	RajeshRastogi	2.00	76578							
+	RajeshReddy	7.00	64445							
+	RajeshSharma	2.00	48606							
+	RajeshSingh	6.00	72366							
+	RajeshThakur	4.00	59522							
+	RajeshVerma	2.00	54884							
+	RekhaAhuja	7.00	55646							
+	RekhaBanerjee	7.00	55616							
+	RekhaBose	2.00	54806							
+	RekhaChatterjee	4.00	53989							
+	RekhaIyer	6.00	50174							
+	RekhaJoshi	5.00	45339							
+	RekhaKapoor	2.00	49484							
+	RekhaKhanna	4.00	50172							
+	RekhaMalhotra	3.00	46847							
+	RekhaMehta	7.00	47079							
+	RekhaMenon	3.00	47648							
+	RekhaNair	6.00	47303							
+	RekhaPatel	3.00	49511							
+	RekhaSingh	6.00	54679							
+	RekhaThakur	2.00	57875							
+	RiaAhuja	8.00	47404							
+	RiaBose	4.00	56702							
+	RiaChatterjee	7.00	49853							
+	RiaGupta	5.00	66040							
+	RiaIyer	8.00	57363							
+	RiaJoshi	4.00	79767							
+	RiaKapoor	4.00	49183							
+	RiaKhanna	5.00	78477							
+	RiaMalhotra	4.00	65000							
+	RiaMehta	7.00	56051							
+	RiaMenon	2.00	50669							
+	RiaPatel	6.00	72225							
+	RiaRastogi	5.00	79722							
+	RiaReddy	3.00	71974							
+	RiaSharma	6.00	56602							
+	RiaThakur	5.00	46747							
+	RiaVerma	2.00	78231							
+	RohanAhuja	2.00	49282							
+	RohanBanerjee	6.00	59520							
+	RohanBose	8.00	46436							
+	RohanChatterjee	4.00	53774							
+	RohanIyer	8.00	70026							
+	RohanJoshi	8.00	75534							
+	RohanKhanna	8.00	60517							
+	RohanMalhotra	3.00	77756							
+	RohanMehta	6.00	65269							
+	RohanMenon	3.00	57742							
+	RohanNair	4.00	75365							
+	RohanRastogi	6.00	45628							
+	RohanReddy	4.00	50271							
+	RohanSingh	3.00	48801							
+	RohanVerma	6.00	46299							
+	SaanviAhuja	3.00	73060							
+	SaanviBanerjee	8.00	48765							
+	SaanviBose	6.00	77481							
+	SaanviIyer	5.00	51101							
+	SaanviJoshi	8.00	62380							
+	SaanviMalhotra	5.00	48996							
+	SaanviMenon	7.00	74783							
+	SaanviNair	6.00	48161							
+	SaanviRastogi	8.00	71064							
+	SaanviReddy	5.00	60682							
+	SaanviSharma	8.00	76177							
+	SaanviThakur	5.00	72162							
+	SaanviVerma	4.00	69695							
+	ShivamBanerjee	8.00	53029							
+	ShivamChatterjee	5.00	49918							
+	ShivamGupta	6.00	63973							
+	ShivamJoshi	8.00	46792							
+	ShivamKhanna	2.00	73436							
+	ShivamMehta	8.00	46007							
+	ShivamMenon	2.00	55506							
+	ShivamPatel	7.00	60597							
+	ShivamRastogi	4.00	69209							
+	ShivamReddy	6.00	75907							
+	ShivamSharma	5.00	71634							
+	ShivamSingh	3.00	51109							
+	ShivamVerma	7.00	54388							
+	SimranAhuja	7.00	72386							
+	SimranBanerjee	6.00	66048							
+	SimranBose	3.00	48003							
+	SimranChatterjee	3.00	64029							
+	SimranJoshi	8.00	56784							
+	SimranKhanna	8.00	75276							
+	SimranMehta	2.00	60021							
+	SimranMenon	7.00	78516							
+	SimranNair	3.00	54779							
+	SimranPatel	8.00	59469							
+	SimranRastogi	2.00	51099							
+	SimranReddy	8.00	52132							
+	SimranSharma	6.00	78573							
+	SimranSingh	4.00	59830							
+	SimranVerma	7.00	69294							
+	SnehaAhuja	6.00	64660							
+	SnehaBanerjee	4.00	73820							
+	SnehaJoshi	8.00	48573							
+	SnehaKapoor	6.00	48509							
+	SnehaMalhotra	3.00	52821							
+	SnehaMenon	5.00	55510							
+	SnehaNair	6.00	55821							
+	SnehaPatel	5.00	73671							
+	SnehaReddy	2.00	67685							
+	SnehaSharma	6.00	59701							
+	SnehaSingh	3.00	55433							
+	SnehaThakur	4.00	62090							
+	SnehaVerma	2.00	77243							
+	SunitaBose	5.00	47041							
+	SunitaChatterjee	5.00	60567							
+	SunitaIyer	5.00	76423							
+	SunitaKapoor	3.00	66678							
+	SunitaMalhotra	6.00	68534							
+	SunitaMenon	2.00	78497							
+	SunitaNair	8.00	46880							
+	SunitaPatel	4.00	75996							
+	SunitaRastogi	4.00	70633							
+	SunitaSharma	2.00	79766							
+	SunitaSingh	8.00	49980							
+	SunitaThakur	3.00	65361							
+	SunitaVerma	8.00	76495							
+	SwatiAhuja	4.00	59409							
+	SwatiBanerjee	7.00	71872							
+	SwatiBose	7.00	53364							
+	SwatiChatterjee	7.00	76556							
+	SwatiGupta	7.00	49833							
+	SwatiIyer	8.00	58739							
+	SwatiJoshi	5.00	71613							
+	SwatiKhanna	2.00	60400							
+	SwatiMenon	7.00	66449							
+	SwatiPatel	6.00	68809							
+	SwatiVerma	4.00	65494							
+	TanviAhuja	8.00	51193							
+	TanviBanerjee	2.00	52779							
+	TanviBose	8.00	69686							
+	TanviChatterjee	7.00	64678							
+	TanviGupta	7.00	53588							
+	TanviKhanna	7.00	65476							
+	TanviMenon	8.00	74076							
+	TanviNair	5.00	64647							
+	TanviPatel	8.00	50050							
+	TanviRastogi	4.00	55700							
+	TanviReddy	2.00	46897							
+	TanviSharma	6.00	76891							
+	TanviSingh	8.00	68089							
+	TanviThakur	6.00	64736							
+	VarunAhuja	8.00	60569							
+	VarunBanerjee	7.00	45433							
+	VarunBose	3.00	51973							
+	VarunIyer	6.00	57215							
+	VarunJoshi	6.00	64912							
+	VarunKhanna	6.00	51786							
+	VarunMalhotra	6.00	54015							
+	VarunMehta	7.00	66109							
+	VarunMenon	5.00	47134							
+	VarunNair	3.00	76102							
+	VarunPatel	4.00	55189							
+	VarunRastogi	5.00	59979							
+	VarunSharma	8.00	75108							
+	VarunSingh	5.00	73523							
+	VarunVerma	4.00	57912							
+	VikasAhuja	6.00	64301							
+	VikasBose	5.00	68962							
+	VikasIyer	6.00	47827							
+	VikasKapoor	3.00	79723							
+	VikasKhanna	4.00	49039							
+	VikasMalhotra	6.00	56925							
+	Vika										
+										
+Row Labels	Count of full_name									
+East	133									
+North	147							Row Labels	Count of full_name	
+South	120							Finance	147	
+West	150							HR	144	
+Grand Total	550							IT	133	
+								Sales	126	
+								Grand Total	550	
+										
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Average of Salary									
+Finance	61293									
+HR	62435									
+IT	63612									
+Sales	61488									
+Grand Total	62197									
+										
+										
+										
+										
+										
+										
+										
+										
+										
+							Sum of Q1 Sales	Sum of Q2 Sales	Sum of Q3 Sales	Sum of Q4 Sales
+Row Labels	Sum of Compensation						7717271.00	8366417.00	8756159.00	9290644.00
+AnanyaKhanna	87948.00									
+AmitSingh	88185.00									
+RiaJoshi	88381.00									
+PriyaNair	88508.00						Quarter	Sales		
+KaranIyer	88521.00						Q1	₹ 77,17,271		
+Grand Total	441543.00						Q2	₹ 83,66,417		
+							Q3	₹ 87,56,159		
+							Q4	₹ 92,90,644		
+										
+										
+										
+										
+										
+Row Labels	Sum of Training Hours	Average of Training Hours2								
+Finance	3905.00	26.56								
+HR	3396.00	23.58								
+IT	3394.00	25.52								
+Sales	3074.00	24.40								
+Grand Total	13769.00	25.03								
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Projects Completed									
+Finance	796.00									
+HR	722.00									
+IT	646.00									
+Sales	658.00									
+Grand Total	2822.00									
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Count of full_name									
+2019	109									
+2020	111									
+2021	115									
+2022	99									
+2023	116									
+Grand Total	550									
+										
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Total_Sales(A1+q2+q3+q4….)									
+Finance	8985420.00									
+HR	8998203.00									
+IT	8281695.00									
+Sales	7865173.00									
+Grand Total	34130491.00									
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Compensation	Sum of Total_Sales(A1+q2+q3+q4….)								
+PriyaNair	88508	83440								
+SunitaSharma	87656	80651								
+MohitChatterjee	87932	73591								
+RiaRastogi	87236	72738								
+KaranIyer	88521	71574								
+AnanyaKhanna	87948	70663								
+KabirSharma	87304	69443								
+NehaGupta	87629	69242								
+DivyaReddy	86185	67682								
+DivyaGupta	87879	66704								
+PriyaJoshi	85852	65324								
+SwatiChatterjee	86087	63823								
+HarshGupta	86684	63093								
+RohanMalhotra	86644	62847								
+AmitSingh	88185	62721								
+VikasKapoor	86167	59118								
+RiaJoshi	88381	58474								
+ShivamReddy	85865	58343								
+AkashThakur	86921	53764								
+KaranGupta	86624	52636								
+Grand Total	1744208	1325871								
+										
+										
+Department	(All)									
+										
+Row Labels	Sum of Salary									
+3.00	4231636									
+2.00	4246284									
+7.00	4783877									
+8.00	5098961									
+5.00	5193137									
+4.00	5234471									
+6.00	5420247									
+Grand Total	34208613									
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Total_Sales(A1+q2+q3+q4….)									
+40.00	1074503.00									
+39.00	998920.00									
+38.00	925371.00									
+37.00	947245.00									
+36.00	984979.00									
+35.00	1006264.00									
+34.00	1161263.00									
+33.00	873426.00									
+32.00	1391120.00									
+31.00	1320643.00									
+30.00	1753232.00									
+29.00	1127536.00									
+28.00	982284.00									
+27.00	1021346.00									
+26.00	830898.00									
+25.00	947058.00									
+24.00	1487463.00									
+23.00	957232.00									
+22.00	1292412.00									
+21.00	1227409.00									
+20.00	896697.00									
+19.00	1014800.00									
+18.00	925044.00									
+17.00	1475079.00									
+16.00	1099694.00									
+15.00	1368230.00									
+14.00	1189076.00									
+13.00	1465128.00									
+12.00	1260649.00									
+11.00	363936.00									
+10.00	761554.00									
+Grand Total	34130491.00									
+										
+										
+	Row Labels	Sum of Projects Completed	Sum of Salary							
+	AaravAhuja	3.00	75840							
+	AaravBanerjee	7.00	66821							
+	AaravBose	2.00	54388							
+	AaravChatterjee	2.00	47448							
+	AaravGupta	5.00	66491							
+	AaravJoshi	5.00	45835							
+	AaravKapoor	8.00	59194							
+	AaravKhanna	7.00	58048							
+	AaravMalhotra	5.00	61306							
+	AaravMehta	8.00	61962							
+	AaravNair	2.00	63539							
+	AaravReddy	2.00	50554							
+	AaravSharma	7.00	73220							
+	AaravThakur	4.00	64070							
+	AdityaAhuja	3.00	75853							
+	AdityaBanerjee	6.00	76162							
+	AdityaIyer	3.00	45418							
+	AdityaMalhotra	5.00	53541							
+	AdityaNair	8.00	53801							
+	AdityaPatel	2.00	45358							
+	AdityaReddy	6.00	49906							
+	AdityaSharma	7.00	64234							
+	AdityaSingh	6.00	63012							
+	AdityaThakur	6.00	66373							
+	AdityaVerma	5.00	69659							
+	AkashAhuja	6.00	63369							
+	AkashGupta	6.00	51263							
+	AkashIyer	4.00	62996							
+	AkashJoshi	4.00	68012							
+	AkashKhanna	5.00	75837							
+	AkashMalhotra	8.00	61353							
+	AkashNair	2.00	65246							
+	AkashReddy	3.00	53893							
+	AkashThakur	7.00	77218							
+	AkashVerma	4.00	64361							
+	AmitChatterjee	3.00	69718							
+	AmitGupta	2.00	53402							
+	AmitIyer	6.00	67853							
+	AmitJoshi	2.00	66089							
+	AmitKhanna	8.00	56393							
+	AmitMalhotra	7.00	69855							
+	AmitMehta	5.00	53318							
+	AmitMenon	6.00	50365							
+	AmitNair	6.00	74264							
+	AmitPatel	5.00	78901							
+	AmitRastogi	8.00	75343							
+	AmitReddy	6.00	46952							
+	AmitSharma	8.00	63783							
+	AmitSingh	5.00	78483							
+	AmitVerma	3.00	58018							
+	AnanyaAhuja	5.00	58402							
+	AnanyaBanerjee	4.00	79757							
+	AnanyaBose	7.00	74714							
+	AnanyaChatterjee	2.00	74041							
+	AnanyaIyer	8.00	52484							
+	AnanyaKapoor	6.00	45730							
+	AnanyaKhanna	4.00	78522							
+	AnanyaMalhotra	7.00	64375							
+	AnanyaMehta	4.00	71926							
+	AnanyaMenon	5.00	52835							
+	AnanyaPatel	2.00	74014							
+	AnanyaRastogi	7.00	50550							
+	AnanyaSingh	8.00	49496							
+	AnanyaVerma	8.00	58342							
+	AnjaliAhuja	3.00	74533							
+	AnjaliBanerjee	8.00	63535							
+	AnjaliBose	2.00	69603							
+	AnjaliIyer	7.00	69887							
+	AnjaliJoshi	5.00	53879							
+	AnjaliKapoor	7.00	60473							
+	AnjaliKhanna	2.00	75426							
+	AnjaliMenon	2.00	63634							
+	AnjaliReddy	4.00	79802							
+	AnjaliSharma	6.00	60010							
+	AnjaliSingh	5.00	55039							
+	AnjaliThakur	8.00	56696							
+	ArjunBose	3.00	62589							
+	ArjunChatterjee	3.00	60897							
+	ArjunKapoor	7.00	63080							
+	ArjunMalhotra	6.00	55868							
+	ArjunMehta	3.00	53649							
+	ArjunNair	6.00	58171							
+	ArjunPatel	8.00	60749							
+	ArjunReddy	3.00	74156							
+	ArjunSingh	4.00	57556							
+	ArjunThakur	3.00	46359							
+	ArjunVerma	6.00	54492							
+	AryanBanerjee	6.00	70289							
+	AryanIyer	8.00	71362							
+	AryanKhanna	2.00	64753							
+	AryanMenon	5.00	62241							
+	AryanNair	7.00	77125							
+	AryanPatel	3.00	59322							
+	AryanRastogi	3.00	58969							
+	AryanReddy	2.00	54172							
+	AryanSharma	8.00	48525							
+	AryanSingh	8.00	76246							
+	AryanVerma	5.00	53273							
+	DeepakBose	3.00	55312							
+	DeepakGupta	6.00	58766							
+	DeepakIyer	4.00	55649							
+	DeepakJoshi	2.00	69283							
+	DeepakKhanna	8.00	54800							
+	DeepakMalhotra	4.00	76230							
+	DeepakNair	5.00	70292							
+	DeepakRastogi	6.00	60674							
+	DeepakSingh	8.00	45752							
+	DeepakThakur	6.00	62988							
+	DeepakVerma	7.00	63338							
+	DivyaAhuja	2.00	79257							
+	DivyaBanerjee	8.00	64846							
+	DivyaBose	2.00	76444							
+	DivyaChatterjee	6.00	63264							
+	DivyaGupta	7.00	78856							
+	DivyaIyer	5.00	47550							
+	DivyaJoshi	2.00	61491							
+	DivyaKapoor	4.00	76565							
+	DivyaKhanna	5.00	46315							
+	DivyaMehta	8.00	74268							
+	DivyaNair	7.00	45102							
+	DivyaPatel	5.00	56641							
+	DivyaReddy	8.00	79770							
+	DivyaThakur	5.00	59607							
+	DivyaVerma	3.00	60297							
+	HarshAhuja	3.00	70925							
+	HarshChatterjee	4.00	54107							
+	HarshGupta	2.00	78459							
+	HarshJoshi	7.00	57721							
+	HarshKhanna	3.00	75344							
+	HarshMalhotra	7.00	58505							
+	HarshMehta	4.00	53800							
+	HarshMenon	3.00	66654							
+	HarshNair	2.00	60979							
+	HarshPatel	7.00	58467							
+	HarshRastogi	6.00	77382							
+	HarshReddy	8.00	52959							
+	HarshSharma	4.00	76667							
+	HarshSingh	4.00	56353							
+	HarshThakur	3.00	70223							
+	HarshVerma	5.00	56329							
+	IshaanAhuja	5.00	70998							
+	IshaanBanerjee	2.00	47036							
+	IshaanBose	2.00	59733							
+	IshaanChatterjee	7.00	70928							
+	IshaanGupta	6.00	56510							
+	IshaanIyer	4.00	72028							
+	IshaanJoshi	3.00	67945							
+	IshaanPatel	7.00	50569							
+	IshaanRastogi	7.00	49949							
+	IshaanSharma	6.00	78046							
+	IshaanSingh	4.00	61644							
+	IshaanThakur	4.00	45551							
+	IshaanVerma	5.00	76734							
+	KabirBanerjee	6.00	74395							
+	KabirBose	5.00	62058							
+	KabirChatterjee	7.00	67126							
+	KabirGupta	2.00	48783							
+	KabirIyer	6.00	69847							
+	KabirJoshi	4.00	52610							
+	KabirKhanna	5.00	45284							
+	KabirMalhotra	7.00	69504							
+	KabirNair	5.00	62623							
+	KabirPatel	7.00	69565							
+	KabirReddy	5.00	65343							
+	KabirSharma	7.00	79019							
+	KabirThakur	2.00	60785							
+	KabirVerma	7.00	73210							
+	KaranBanerjee	4.00	68283							
+	KaranChatterjee	7.00	61719							
+	KaranGupta	7.00	79696							
+	KaranIyer	5.00	79193							
+	KaranJoshi	8.00	45386							
+	KaranKapoor	5.00	58813							
+	KaranKhanna	7.00	62391							
+	KaranMalhotra	5.00	67646							
+	KaranMehta	4.00	54740							
+	KaranPatel	6.00	75962							
+	KaranRastogi	8.00	72313							
+	KaranReddy	6.00	65875							
+	KaranVerma	7.00	56919							
+	KrishnaAhuja	8.00	54705							
+	KrishnaBanerjee	4.00	65682							
+	KrishnaBose	7.00	71922							
+	KrishnaChatterjee	6.00	61049							
+	KrishnaGupta	5.00	54599							
+	KrishnaIyer	2.00	50011							
+	KrishnaJoshi	5.00	76248							
+	KrishnaKapoor	4.00	64962							
+	KrishnaKhanna	7.00	58557							
+	KrishnaMalhotra	8.00	46026							
+	KrishnaMehta	6.00	62822							
+	KrishnaMenon	7.00	59380							
+	KrishnaNair	8.00	48282							
+	KrishnaPatel	2.00	66305							
+	KrishnaRastogi	8.00	66532							
+	KrishnaReddy	5.00	78816							
+	KrishnaSharma	4.00	79501							
+	KrishnaThakur	3.00	62223							
+	KrishnaVerma	6.00	47996							
+	ManishAhuja	8.00	48664							
+	ManishBanerjee	7.00	76010							
+	ManishBose	8.00	47775							
+	ManishChatterjee	3.00	65380							
+	ManishGupta	4.00	63421							
+	ManishIyer	8.00	76170							
+	ManishKhanna	7.00	75996							
+	ManishMalhotra	8.00	63957							
+	ManishNair	5.00	72465							
+	ManishReddy	4.00	61155							
+	ManishSharma	5.00	74593							
+	ManishSingh	6.00	65254							
+	ManishThakur	7.00	47117							
+	MeeraAhuja	3.00	59341							
+	MeeraBanerjee	4.00	52506							
+	MeeraBose	5.00	55318							
+	MeeraChatterjee	7.00	49793							
+	MeeraGupta	4.00	71794							
+	MeeraIyer	6.00	62986							
+	MeeraJoshi	4.00	65840							
+	MeeraKapoor	4.00	72301							
+	MeeraKhanna	8.00	69712							
+	MeeraPatel	8.00	73151							
+	MeeraRastogi	5.00	63049							
+	MeeraSharma	8.00	50139							
+	MeeraSingh	4.00	56350							
+	MeeraThakur	5.00	74987							
+	MeeraVerma	4.00	52401							
+	MohitBanerjee	6.00	49144							
+	MohitBose	5.00	67122							
+	MohitChatterjee	5.00	79475							
+	MohitIyer	2.00	54720							
+	MohitKapoor	3.00	61447							
+	MohitMehta	8.00	79981							
+	MohitMenon	3.00	69464							
+	MohitNair	6.00	67535							
+	MohitPatel	3.00	45923							
+	MohitSingh	8.00	65535							
+	MohitVerma	3.00	70082							
+	NehaAhuja	5.00	63914							
+	NehaBanerjee	8.00	75450							
+	NehaBose	5.00	68971							
+	NehaChatterjee	6.00	56308							
+	NehaGupta	2.00	77913							
+	NehaIyer	4.00	76325							
+	NehaKapoor	6.00	56514							
+	NehaKhanna	2.00	77595							
+	NehaMehta	3.00	61951							
+	NehaMenon	4.00	54447							
+	NehaNair	7.00	72193							
+	NehaPatel	5.00	52202							
+	NehaRastogi	4.00	51225							
+	NehaReddy	6.00	47691							
+	NehaSharma	5.00	53480							
+	NehaThakur	3.00	64043							
+	NehaVerma	3.00	53837							
+	NikhilAhuja	4.00	58370							
+	NikhilBanerjee	3.00	62226							
+	NikhilBose	4.00	55614							
+	NikhilGupta	3.00	65274							
+	NikhilIyer	4.00	58464							
+	NikhilJoshi	5.00	76407							
+	NikhilKapoor	8.00	45545							
+	NikhilKhanna	6.00	60152							
+	NikhilMalhotra	2.00	57280							
+	NikhilMehta	2.00	54691							
+	NikhilMenon	6.00	60962							
+	NikhilNair	4.00	74524							
+	NikhilPatel	8.00	51311							
+	NikhilRastogi	5.00	55196							
+	NikhilSharma	6.00	69409							
+	NikhilSingh	2.00	73620							
+	NishaAhuja	3.00	62634							
+	NishaBanerjee	3.00	70814							
+	NishaBose	4.00	68563							
+	NishaChatterjee	4.00	59098							
+	NishaGupta	4.00	63132							
+	NishaIyer	4.00	62527							
+	NishaJoshi	8.00	70339							
+	NishaKhanna	2.00	65021							
+	NishaPatel	4.00	51489							
+	NishaRastogi	4.00	71144							
+	NishaReddy	7.00	57252							
+	NishaSharma	3.00	77035							
+	NishaVerma	6.00	65611							
+	PayalAhuja	2.00	69970							
+	PayalBanerjee	6.00	46689							
+	PayalChatterjee	7.00	63105							
+	PayalGupta	3.00	54268							
+	PayalJoshi	8.00	46686							
+	PayalKapoor	2.00	69846							
+	PayalMehta	3.00	76393							
+	PayalMenon	4.00	68394							
+	PayalNair	2.00	53558							
+	PayalPatel	6.00	45250							
+	PayalRastogi	8.00	78127							
+	PayalReddy	6.00	47772							
+	PayalSingh	2.00	72238							
+	PayalThakur	2.00	51977							
+	PoojaBanerjee	8.00	70278							
+	PoojaBose	2.00	70771							
+	PoojaChatterjee	2.00	59280							
+	PoojaGupta	7.00	74819							
+	PoojaJoshi	7.00	75672							
+	PoojaKapoor	7.00	76481							
+	PoojaKhanna	6.00	75947							
+	PoojaMalhotra	5.00	70430							
+	PoojaPatel	5.00	46067							
+	PoojaRastogi	8.00	49425							
+	PoojaReddy	6.00	49486							
+	PoojaSharma	7.00	48550							
+	PoojaSingh	2.00	64427							
+	PoojaThakur	6.00	69311							
+	PreetiAhuja	3.00	74439							
+	PreetiBanerjee	3.00	73028							
+	PreetiBose	4.00	55772							
+	PreetiChatterjee	8.00	74223							
+	PreetiGupta	8.00	67461							
+	PreetiIyer	6.00	73992							
+	PreetiJoshi	5.00	65854							
+	PreetiKapoor	3.00	66532							
+	PreetiKhanna	4.00	55418							
+	PreetiMalhotra	5.00	61772							
+	PreetiMehta	6.00	55484							
+	PreetiNair	5.00	56894							
+	PreetiPatel	5.00	58774							
+	PreetiSharma	6.00	49453							
+	PriyaAhuja	7.00	64555							
+	PriyaBanerjee	7.00	53272							
+	PriyaBose	2.00	58242							
+	PriyaGupta	3.00	61268							
+	PriyaIyer	5.00	48451							
+	PriyaJoshi	3.00	79261							
+	PriyaKapoor	8.00	70469							
+	PriyaMehta	4.00	65310							
+	PriyaMenon	6.00	68726							
+	PriyaNair	3.00	79356							
+	PriyaRastogi	3.00	64894							
+	PriyaReddy	7.00	55901							
+	PriyaSharma	4.00	71438							
+	PriyaVerma	2.00	60080							
+	RahulAhuja	4.00	61223							
+	RahulChatterjee	5.00	75863							
+	RahulGupta	3.00	56416							
+	RahulIyer	7.00	51385							
+	RahulKhanna	4.00	56215							
+	RahulMalhotra	4.00	51982							
+	RahulMehta	7.00	55736							
+	RahulPatel	7.00	53504							
+	RahulRastogi	6.00	75241							
+	RahulReddy	2.00	62343							
+	RahulSingh	8.00	71175							
+	RajeshAhuja	5.00	54232							
+	RajeshBanerjee	6.00	73716							
+	RajeshBose	4.00	68674							
+	RajeshChatterjee	2.00	60938							
+	RajeshGupta	8.00	61026							
+	RajeshIyer	5.00	76703							
+	RajeshJoshi	3.00	68467							
+	RajeshKapoor	8.00	49862							
+	RajeshKhanna	4.00	62079							
+	RajeshMehta	7.00	48000							
+	RajeshMenon	4.00	73969							
+	RajeshNair	6.00	50175							
+	RajeshPatel	2.00	69472							
+	RajeshRastogi	2.00	76578							
+	RajeshReddy	7.00	64445							
+	RajeshSharma	2.00	48606							
+	RajeshSingh	6.00	72366							
+	RajeshThakur	4.00	59522							
+	RajeshVerma	2.00	54884							
+	RekhaAhuja	7.00	55646							
+	RekhaBanerjee	7.00	55616							
+	RekhaBose	2.00	54806							
+	RekhaChatterjee	4.00	53989							
+	RekhaIyer	6.00	50174							
+	RekhaJoshi	5.00	45339							
+	RekhaKapoor	2.00	49484							
+	RekhaKhanna	4.00	50172							
+	RekhaMalhotra	3.00	46847							
+	RekhaMehta	7.00	47079							
+	RekhaMenon	3.00	47648							
+	RekhaNair	6.00	47303							
+	RekhaPatel	3.00	49511							
+	RekhaSingh	6.00	54679							
+	RekhaThakur	2.00	57875							
+	RiaAhuja	8.00	47404							
+	RiaBose	4.00	56702							
+	RiaChatterjee	7.00	49853							
+	RiaGupta	5.00	66040							
+	RiaIyer	8.00	57363							
+	RiaJoshi	4.00	79767							
+	RiaKapoor	4.00	49183							
+	RiaKhanna	5.00	78477							
+	RiaMalhotra	4.00	65000							
+	RiaMehta	7.00	56051							
+	RiaMenon	2.00	50669							
+	RiaPatel	6.00	72225							
+	RiaRastogi	5.00	79722							
+	RiaReddy	3.00	71974							
+	RiaSharma	6.00	56602							
+	RiaThakur	5.00	46747							
+	RiaVerma	2.00	78231							
+	RohanAhuja	2.00	49282							
+	RohanBanerjee	6.00	59520							
+	RohanBose	8.00	46436							
+	RohanChatterjee	4.00	53774							
+	RohanIyer	8.00	70026							
+	RohanJoshi	8.00	75534							
+	RohanKhanna	8.00	60517							
+	RohanMalhotra	3.00	77756							
+	RohanMehta	6.00	65269							
+	RohanMenon	3.00	57742							
+	RohanNair	4.00	75365							
+	RohanRastogi	6.00	45628							
+	RohanReddy	4.00	50271							
+	RohanSingh	3.00	48801							
+	RohanVerma	6.00	46299							
+	SaanviAhuja	3.00	73060							
+	SaanviBanerjee	8.00	48765							
+	SaanviBose	6.00	77481							
+	SaanviIyer	5.00	51101							
+	SaanviJoshi	8.00	62380							
+	SaanviMalhotra	5.00	48996							
+	SaanviMenon	7.00	74783							
+	SaanviNair	6.00	48161							
+	SaanviRastogi	8.00	71064							
+	SaanviReddy	5.00	60682							
+	SaanviSharma	8.00	76177							
+	SaanviThakur	5.00	72162							
+	SaanviVerma	4.00	69695							
+	ShivamBanerjee	8.00	53029							
+	ShivamChatterjee	5.00	49918							
+	ShivamGupta	6.00	63973							
+	ShivamJoshi	8.00	46792							
+	ShivamKhanna	2.00	73436							
+	ShivamMehta	8.00	46007							
+	ShivamMenon	2.00	55506							
+	ShivamPatel	7.00	60597							
+	ShivamRastogi	4.00	69209							
+	ShivamReddy	6.00	75907							
+	ShivamSharma	5.00	71634							
+	ShivamSingh	3.00	51109							
+	ShivamVerma	7.00	54388							
+	SimranAhuja	7.00	72386							
+	SimranBanerjee	6.00	66048							
+	SimranBose	3.00	48003							
+	SimranChatterjee	3.00	64029							
+	SimranJoshi	8.00	56784							
+	SimranKhanna	8.00	75276							
+	SimranMehta	2.00	60021							
+	SimranMenon	7.00	78516							
+	SimranNair	3.00	54779							
+	SimranPatel	8.00	59469							
+	SimranRastogi	2.00	51099							
+	SimranReddy	8.00	52132							
+	SimranSharma	6.00	78573							
+	SimranSingh	4.00	59830							
+	SimranVerma	7.00	69294							
+	SnehaAhuja	6.00	64660							
+	SnehaBanerjee	4.00	73820							
+	SnehaJoshi	8.00	48573							
+	SnehaKapoor	6.00	48509							
+	SnehaMalhotra	3.00	52821							
+	SnehaMenon	5.00	55510							
+	SnehaNair	6.00	55821							
+	SnehaPatel	5.00	73671							
+	SnehaReddy	2.00	67685							
+	SnehaSharma	6.00	59701							
+	SnehaSingh	3.00	55433							
+	SnehaThakur	4.00	62090							
+	SnehaVerma	2.00	77243							
+	SunitaBose	5.00	47041							
+	SunitaChatterjee	5.00	60567							
+	SunitaIyer	5.00	76423							
+	SunitaKapoor	3.00	66678							
+	SunitaMalhotra	6.00	68534							
+	SunitaMenon	2.00	78497							
+	SunitaNair	8.00	46880							
+	SunitaPatel	4.00	75996							
+	SunitaRastogi	4.00	70633							
+	SunitaSharma	2.00	79766							
+	SunitaSingh	8.00	49980							
+	SunitaThakur	3.00	65361							
+	SunitaVerma	8.00	76495							
+	SwatiAhuja	4.00	59409							
+	SwatiBanerjee	7.00	71872							
+	SwatiBose	7.00	53364							
+	SwatiChatterjee	7.00	76556							
+	SwatiGupta	7.00	49833							
+	SwatiIyer	8.00	58739							
+	SwatiJoshi	5.00	71613							
+	SwatiKhanna	2.00	60400							
+	SwatiMenon	7.00	66449							
+	SwatiPatel	6.00	68809							
+	SwatiVerma	4.00	65494							
+	TanviAhuja	8.00	51193							
+	TanviBanerjee	2.00	52779							
+	TanviBose	8.00	69686							
+	TanviChatterjee	7.00	64678							
+	TanviGupta	7.00	53588							
+	TanviKhanna	7.00	65476							
+	TanviMenon	8.00	74076							
+	TanviNair	5.00	64647							
+	TanviPatel	8.00	50050							
+	TanviRastogi	4.00	55700							
+	TanviReddy	2.00	46897							
+	TanviSharma	6.00	76891							
+	TanviSingh	8.00	68089							
+	TanviThakur	6.00	64736							
+	VarunAhuja	8.00	60569							
+	VarunBanerjee	7.00	45433							
+	VarunBose	3.00	51973							
+	VarunIyer	6.00	57215							
+	VarunJoshi	6.00	64912							
+	VarunKhanna	6.00	51786							
+	VarunMalhotra	6.00	54015							
+	VarunMehta	7.00	66109							
+	VarunMenon	5.00	47134							
+	VarunNair	3.00	76102							
+	VarunPatel	4.00	55189							
+	VarunRastogi	5.00	59979							
+	VarunSharma	8.00	75108							
+	VarunSingh	5.00	73523							
+	VarunVerma	4.00	57912							
+	VikasAhuja	6.00	64301							
+	VikasBose	5.00	68962							
+	VikasIyer	6.00	47827							
+	VikasKapoor	3.00	79723							
+	VikasKhanna	4.00	49039							
+	VikasMalhotra	6.00	56925							
+	VikasNair	5.00	45434							
+	VikasPatel	6.00	74885							
+	VikasReddy	7.00	58340							
+	VikasSharma	6.00	49800							
+	VikasVerma	6.00	49406							
+	VivekAhuja	2.00	58325							
+	VivekBanerjee	5.00	52903							
+	VivekGupta	8.00	58548							
+	VivekIyer	4.00	68982							
+	VivekJoshi	8.00	47905							
+	VivekKhanna	8.00	57839							
+	VivekMalhotra	3.00	50376							
+	VivekMehta	8.00	68712							
+	VivekMenon	7.00	62141							
+	VivekPatel	4.00	48527							
+	VivekReddy	5.00	70500							
+	VivekSharma	6.00	48843							
+	VivekSingh	5.00	65481							
+	VivekThakur	5.00	62583							
+	VivekVerma	4.00	66663							
+	Grand Total	2822.00	34208613							
+										
+										
+Row Labels	Count of full_name									
+East	133									
+North	147							Row Labels	Count of full_name	
+South	120							Finance	147	
+West	150							HR	144	
+Grand Total	550							IT	133	
+								Sales	126	
+								Grand Total	550	
+										
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Average of Salary									
+Finance	61293									
+HR	62435									
+IT	63612									
+Sales	61488									
+Grand Total	62197									
+										
+										
+										
+										
+										
+										
+										
+										
+										
+							Sum of Q1 Sales	Sum of Q2 Sales	Sum of Q3 Sales	Sum of Q4 Sales
+Row Labels	Sum of Compensation						7717271.00	8366417.00	8756159.00	9290644.00
+AnanyaKhanna	87948.00									
+AmitSingh	88185.00									
+RiaJoshi	88381.00									
+PriyaNair	88508.00						Quarter	Sales		
+KaranIyer	88521.00						Q1	₹ 77,17,271		
+Grand Total	441543.00						Q2	₹ 83,66,417		
+							Q3	₹ 87,56,159		
+							Q4	₹ 92,90,644		
+										
+										
+										
+										
+										
+Row Labels	Sum of Training Hours	Average of Training Hours2								
+Finance	3905.00	26.56								
+HR	3396.00	23.58								
+IT	3394.00	25.52								
+Sales	3074.00	24.40								
+Grand Total	13769.00	25.03								
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Projects Completed									
+Finance	796.00									
+HR	722.00									
+IT	646.00									
+Sales	658.00									
+Grand Total	2822.00									
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Count of full_name									
+2019	109									
+2020	111									
+2021	115									
+2022	99									
+2023	116									
+Grand Total	550									
+										
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Total_Sales(A1+q2+q3+q4….)									
+Finance	8985420.00									
+HR	8998203.00									
+IT	8281695.00									
+Sales	7865173.00									
+Grand Total	34130491.00									
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Compensation	Sum of Total_Sales(A1+q2+q3+q4….)								
+PriyaNair	88508	83440								
+SunitaSharma	87656	80651								
+MohitChatterjee	87932	73591								
+RiaRastogi	87236	72738								
+KaranIyer	88521	71574								
+AnanyaKhanna	87948	70663								
+KabirSharma	87304	69443								
+NehaGupta	87629	69242								
+DivyaReddy	86185	67682								
+DivyaGupta	87879	66704								
+PriyaJoshi	85852	65324								
+SwatiChatterjee	86087	63823								
+HarshGupta	86684	63093								
+RohanMalhotra	86644	62847								
+AmitSingh	88185	62721								
+VikasKapoor	86167	59118								
+RiaJoshi	88381	58474								
+ShivamReddy	85865	58343								
+AkashThakur	86921	53764								
+KaranGupta	86624	52636								
+Grand Total	1744208	1325871								
+										
+										
+Department	(All)									
+										
+Row Labels	Sum of Salary									
+3.00	4231636									
+2.00	4246284									
+7.00	4783877									
+8.00	5098961									
+5.00	5193137									
+4.00	5234471									
+6.00	5420247									
+Grand Total	34208613									
+										
+										
+										
+										
+										
+										
+										
+Row Labels	Sum of Total_Sales(A1+q2+q3+q4….)									
+40.00	1074503.00									
+39.00	998920.00									
+38.00	925371.00									
+37.00	947245.00									
+36.00	984979.00									
+35.00	1006264.00									
+34.00	1161263.00									
+33.00	873426.00									
+32.00	1391120.00									
+31.00	1320643.00									
+30.00	1753232.00									
+29.00	1127536.00									
+28.00	982284.00									
+27.00	1021346.00									
+26.00	830898.00									
+25.00	947058.00									
+24.00	1487463.00									
+23.00	957232.00									
+22.00	1292412.00									
+21.00	1227409.00									
+20.00	896697.00									
+19.00	1014800.00									
+18.00	925044.00									
+17.00	1475079.00									
+16.00	1099694.00									
+15.00	1368230.00									
+14.00	1189076.00									
+13.00	1465128.00									
+12.00	1260649.00									
+11.00	363936.00									
+10.00	761554.00									
+Grand Total	34130491.00									
+										
+										
+	Row Labels	Sum of Projects Completed	Sum of Salary							
+	AaravAhuja	3.00	75840							
+	AaravBanerjee	7.00	66821							
+	AaravBose	2.00	54388							
+	AaravChatterjee	2.00	47448							
+	AaravGupta	5.00	66491							
+	AaravJoshi	5.00	45835							
+	AaravKapoor	8.00	59194							
+	AaravKhanna	7.00	58048							
+	AaravMalhotra	5.00	61306							
+	AaravMehta	8.00	61962							
+	AaravNair	2.00	63539							
+	AaravReddy	2.00	50554							
+	AaravSharma	7.00	73220							
+	AaravThakur	4.00	64070							
+	AdityaAhuja	3.00	75853							
+	AdityaBanerjee	6.00	76162							
+	AdityaIyer	3.00	45418							
+	AdityaMalhotra	5.00	53541							
+	AdityaNair	8.00	53801							
+	AdityaPatel	2.00	45358							
+	AdityaReddy	6.00	49906							
+	AdityaSharma	7.00	64234							
+	AdityaSingh	6.00	63012							
+	AdityaThakur	6.00	66373							
+	AdityaVerma	5.00	69659							
+	AkashAhuja	6.00	63369							
+	AkashGupta	6.00	51263							
+	AkashIyer	4.00	62996							
+	AkashJoshi	4.00	68012							
+	AkashKhanna	5.00	75837							
+	AkashMalhotra	8.00	61353							
+	AkashNair	2.00	65246							
+	AkashReddy	3.00	53893							
+	AkashThakur	7.00	77218							
+	AkashVerma	4.00	64361							
+	AmitChatterjee	3.00	69718							
+	AmitGupta	2.00	53402							
+	AmitIyer	6.00	67853							
+	AmitJoshi	2.00	66089							
+	AmitKhanna	8.00	56393							
+	AmitMalhotra	7.00	69855							
+	AmitMehta	5.00	53318							
+	AmitMenon	6.00	50365							
+	AmitNair	6.00	74264							
+	AmitPatel	5.00	78901							
+	AmitRastogi	8.00	75343							
+	AmitReddy	6.00	46952							
+	AmitSharma	8.00	63783							
+	AmitSingh	5.00	78483							
+	AmitVerma	3.00	58018							
+	AnanyaAhuja	5.00	58402							
+	AnanyaBanerjee	4.00	79757							
+	AnanyaBose	7.00	74714							
+	AnanyaChatterjee	2.00	74041							
+	AnanyaIyer	8.00	52484							
+	AnanyaKapoor	6.00	45730							
+	AnanyaKhanna	4.00	78522							
+	AnanyaMalhotra	7.00	64375							
+	AnanyaMehta	4.00	71926							
+	AnanyaMenon	5.00	52835							
+	AnanyaPatel	2.00	74014							
+	AnanyaRastogi	7.00	50550							
+	AnanyaSingh	8.00	49496							
+	AnanyaVerma	8.00	58342							
+	AnjaliAhuja	3.00	74533							
+	AnjaliBanerjee	8.00	63535							
+	AnjaliBose	2.00	69603							
+	AnjaliIyer	7.00	69887							
+	AnjaliJoshi	5.00	53879							
+	AnjaliKapoor	7.00	60473							
+	AnjaliKhanna	2.00	75426							
+	AnjaliMenon	2.00	63634							
+	AnjaliReddy	4.00	79802							
+	AnjaliSharma	6.00	60010							
+	AnjaliSingh	5.00	55039							
+	AnjaliThakur	8.00	56696							
+	ArjunBose	3.00	62589							
+	ArjunChatterjee	3.00	60897							
+	ArjunKapoor	7.00	63080							
+	ArjunMalhotra	6.00	55868							
+	ArjunMehta	3.00	53649							
+	ArjunNair	6.00	58171							
+	ArjunPatel	8.00	60749							
+	ArjunReddy	3.00	74156							
+	ArjunSingh	4.00	57556							
+	ArjunThakur	3.00	46359							
+	ArjunVerma	6.00	54492							
+	AryanBanerjee	6.00	70289							
+	AryanIyer	8.00	71362							
+	AryanKhanna	2.00	64753							
+	AryanMenon	5.00	62241							
+	AryanNair	7.00	77125							
+	AryanPatel	3.00	59322							
+	AryanRastogi	3.00	58969							
+	AryanReddy	2.00	54172							
+	AryanSharma	8.00	48525							
+	AryanSingh	8.00	76246							
+	AryanVerma	5.00	53273							
+	DeepakBose	3.00	55312							
+	DeepakGupta	6.00	58766							
+	DeepakIyer	4.00	55649							
+	DeepakJoshi	2.00	69283							
+	DeepakKhanna	8.00	54800							
+	DeepakMalhotra	4.00	76230							
+	DeepakNair	5.00	70292							
+	DeepakRastogi	6.00	60674							
+	DeepakSingh	8.00	45752							
+	DeepakThakur	6.00	62988							
+	DeepakVerma	7.00	63338							
+	DivyaAhuja	2.00	79257							
+	DivyaBanerjee	8.00	64846							
+	DivyaBose	2.00	76444							
+	DivyaChatterjee	6.00	63264							
+	DivyaGupta	7.00	78856							
+	DivyaIyer	5.00	47550							
+	DivyaJoshi	2.00	61491							
+	DivyaKapoor	4.00	76565							
+	DivyaKhanna	5.00	46315							
+	DivyaMehta	8.00	74268							
+	DivyaNair	7.00	45102							
+	DivyaPatel	5.00	56641							
+	DivyaReddy	8.00	79770							
+	DivyaThakur	5.00	59607							
+	DivyaVerma	3.00	60297							
+	HarshAhuja	3.00	70925							
+	HarshChatterjee	4.00	54107							
+	HarshGupta	2.00	78459							
+	HarshJoshi	7.00	57721							
+	HarshKhanna	3.00	75344							
+	HarshMalhotra	7.00	58505							
+	HarshMehta	4.00	53800							
+	HarshMenon	3.00	66654							
+	HarshNair	2.00	60979							
+	HarshPatel	7.00	58467							
+	HarshRastogi	6.00	77382							
+	HarshReddy	8.00	52959							
+	HarshSharma	4.00	76667							
+	HarshSingh	4.00	56353							
+	HarshThakur	3.00	70223							
+	HarshVerma	5.00	56329							
+	IshaanAhuja	5.00	70998							
+	IshaanBanerjee	2.00	47036							
+	IshaanBose	2.00	59733							
+	IshaanChatterjee	7.00	70928							
+	IshaanGupta	6.00	56510							
+	IshaanIyer	4.00	72028							
+	IshaanJoshi	3.00	67945							
+	IshaanPatel	7.00	50569							
+	IshaanRastogi	7.00	49949							
+	IshaanSharma	6.00	78046							
+	IshaanSingh	4.00	61644							
+	IshaanThakur	4.00	45551							
+	IshaanVerma	5.00	76734							
+	KabirBanerjee	6.00	74395							
+	KabirBose	5.00	62058							
+	KabirChatterjee	7.00	67126							
+	KabirGupta	2.00	48783							
+	KabirIyer	6.00	69847							
+	KabirJoshi	4.00	52610							
+	KabirKhanna	5.00	45284							
+	KabirMalhotra	7.00	69504							
+	KabirNair	5.00	62623							
+	KabirPatel	7.00	69565							
+	KabirReddy	5.00	65343							
+	KabirSharma	7.00	79019							
+	KabirThakur	2.00	60785							
+	KabirVerma	7.00	73210							
+	KaranBanerjee	4.00	68283							
+	KaranChatterjee	7.00	61719							
+	KaranGupta	7.00	79696							
+	KaranIyer	5.00	79193							
+	KaranJoshi	8.00	45386							
+	KaranKapoor	5.00	58813							
+	KaranKhanna	7.00	62391							
+	KaranMalhotra	5.00	67646							
+	KaranMehta	4.00	54740							
+	KaranPatel	6.00	75962							
+	KaranRastogi	8.00	72313							
+	KaranReddy	6.00	65875							
+	KaranVerma	7.00	56919							
+	KrishnaAhuja	8.00	54705							
+	KrishnaBanerjee	4.00	65682							
+	KrishnaBose	7.00	71922							
+	KrishnaChatterjee	6.00	61049							
+	KrishnaGupta	5.00	54599							
+	KrishnaIyer	2.00	50011							
+	KrishnaJoshi	5.00	76248							
+	KrishnaKapoor	4.00	64962							
+	KrishnaKhanna	7.00	58557							
+	KrishnaMalhotra	8.00	46026							
+	KrishnaMehta	6.00	62822							
+	KrishnaMenon	7.00	59380							
+	KrishnaNair	8.00	48282							
+	KrishnaPatel	2.00	66305							
+	KrishnaRastogi	8.00	66532							
+	KrishnaReddy	5.00	78816							
+	KrishnaSharma	4.00	79501							
+	KrishnaThakur	3.00	62223							
+	KrishnaVerma	6.00	47996							
+	ManishAhuja	8.00	48664							
+	ManishBanerjee	7.00	76010							
+	ManishBose	8.00	47775							
+	ManishChatterjee	3.00	65380							
+	ManishGupta	4.00	63421							
+	ManishIyer	8.00	76170							
+	ManishKhanna	7.00	75996							
+	ManishMalhotra	8.00	63957							
+	ManishNair	5.00	72465							
+	ManishReddy	4.00	61155							
+	ManishSharma	5.00	74593							
+	ManishSingh	6.00	65254							
+	ManishThakur	7.00	47117							
+	MeeraAhuja	3.00	59341							
+	MeeraBanerjee	4.00	52506							
+	MeeraBose	5.00	55318							
+	MeeraChatterjee	7.00	49793							
+	MeeraGupta	4.00	71794							
+	MeeraIyer	6.00	62986							
+	MeeraJoshi	4.00	65840							
+	MeeraKapoor	4.00	72301							
+	MeeraKhanna	8.00	69712							
+	MeeraPatel	8.00	73151							
+	MeeraRastogi	5.00	63049							
+	MeeraSharma	8.00	50139							
+	MeeraSingh	4.00	56350							
+	MeeraThakur	5.00	74987							
+	MeeraVerma	4.00	52401							
+	MohitBanerjee	6.00	49144							
+	MohitBose	5.00	67122							
+	MohitChatterjee	5.00	79475							
+	MohitIyer	2.00	54720							
+	MohitKapoor	3.00	61447							
+	MohitMehta	8.00	79981							
+	MohitMenon	3.00	69464							
+	MohitNair	6.00	67535							
+	MohitPatel	3.00	45923							
+	MohitSingh	8.00	65535							
+	MohitVerma	3.00	70082							
+	NehaAhuja	5.00	63914							
+	NehaBanerjee	8.00	75450							
+	NehaBose	5.00	68971							
+	NehaChatterjee	6.00	56308							
+	NehaGupta	2.00	77913							
+	NehaIyer	4.00	76325							
+	NehaKapoor	6.00	56514							
+	NehaKhanna	2.00	77595							
+	NehaMehta	3.00	61951							
+	NehaMenon	4.00	54447							
+	NehaNair	7.00	72193							
+	NehaPatel	5.00	52202							
+	NehaRastogi	4.00	51225							
+	NehaReddy	6.00	47691							
+	NehaSharma	5.00	53480							
+	NehaThakur	3.00	64043							
+	NehaVerma	3.00	53837							
+	NikhilAhuja	4.00	58370							
+	NikhilBanerjee	3.00	62226							
+	NikhilBose	4.00	55614							
+	NikhilGupta	3.00	65274							
+	NikhilIyer	4.00	58464							
+	NikhilJoshi	5.00	76407							
+	NikhilKapoor	8.00	45545							
+	NikhilKhanna	6.00	60152							
+	NikhilMalhotra	2.00	57280							
+	NikhilMehta	2.00	54691							
+	NikhilMenon	6.00	60962							
+	NikhilNair	4.00	74524							
+	NikhilPatel	8.00	51311							
+	NikhilRastogi	5.00	55196							
+	NikhilSharma	6.00	69409							
+	NikhilSingh	2.00	73620							
+	NishaAhuja	3.00	62634							
+	NishaBanerjee	3.00	70814							
+	NishaBose	4.00	68563							
+	NishaChatterjee	4.00	59098							
+	NishaGupta	4.00	63132							
+	NishaIyer	4.00	62527							
+	NishaJoshi	8.00	70339							
+	NishaKhanna	2.00	65021							
+	NishaPatel	4.00	51489							
+	NishaRastogi	4.00	71144							
+	NishaReddy	7.00	57252							
+	NishaSharma	3.00	77035							
+	NishaVerma	6.00	65611							
+	PayalAhuja	2.00	69970							
+	PayalBanerjee	6.00	46689							
+	PayalChatterjee	7.00	63105							
+	PayalGupta	3.00	54268							
+	PayalJoshi	8.00	46686							
+	PayalKapoor	2.00	69846							
+	PayalMehta	3.00	76393							
+	PayalMenon	4.00	68394							
+	PayalNair	2.00	53558							
+	PayalPatel	6.00	45250							
+	PayalRastogi	8.00	78127							
+	PayalReddy	6.00	47772							
+	PayalSingh	2.00	72238							
+	PayalThakur	2.00	51977							
+	PoojaBanerjee	8.00	70278							
+	PoojaBose	2.00	70771							
+	PoojaChatterjee	2.00	59280							
+	PoojaGupta	7.00	74819							
+	PoojaJoshi	7.00	75672							
+	PoojaKapoor	7.00	76481							
+	PoojaKhanna	6.00	75947							
+	PoojaMalhotra	5.00	70430							
+	PoojaPatel	5.00	46067							
+	PoojaRastogi	8.00	49425							
+	PoojaReddy	6.00	49486							
+	PoojaSharma	7.00	48550							
+	PoojaSingh	2.00	64427							
+	PoojaThakur	6.00	69311							
+	PreetiAhuja	3.00	74439							
+	PreetiBanerjee	3.00	73028							
+	PreetiBose	4.00	55772							
+	PreetiChatterjee	8.00	74223							
+	PreetiGupta	8.00	67461							
+	PreetiIyer	6.00	73992							
+	PreetiJoshi	5.00	65854							
+	PreetiKapoor	3.00	66532							
+	PreetiKhanna	4.00	55418							
+	PreetiMalhotra	5.00	61772							
+	PreetiMehta	6.00	55484							
+	PreetiNair	5.00	56894							
+	PreetiPatel	5.00	58774							
+	PreetiSharma	6.00	49453							
+	PriyaAhuja	7.00	64555							
+	PriyaBanerjee	7.00	53272							
+	PriyaBose	2.00	58242							
+	PriyaGupta	3.00	61268							
+	PriyaIyer	5.00	48451							
+	PriyaJoshi	3.00	79261							
+	PriyaKapoor	8.00	70469							
+	PriyaMehta	4.00	65310							
+	PriyaMenon	6.00	68726							
+	PriyaNair	3.00	79356							
+	PriyaRastogi	3.00	64894							
+	PriyaReddy	7.00	55901							
+	PriyaSharma	4.00	71438							
+	PriyaVerma	2.00	60080							
+	RahulAhuja	4.00	61223							
+	RahulChatterjee	5.00	75863							
+	RahulGupta	3.00	56416							
+	RahulIyer	7.00	51385							
+	RahulKhanna	4.00	56215							
+	RahulMalhotra	4.00	51982							
+	RahulMehta	7.00	55736							
+	RahulPatel	7.00	53504							
+	RahulRastogi	6.00	75241							
+	RahulReddy	2.00	62343							
+	RahulSingh	8.00	71175							
+	RajeshAhuja	5.00	54232							
+	RajeshBanerjee	6.00	73716							
+	RajeshBose	4.00	68674							
+	RajeshChatterjee	2.00	60938							
+	RajeshGupta	8.00	61026							
+	RajeshIyer	5.00	76703							
+	RajeshJoshi	3.00	68467							
+	RajeshKapoor	8.00	49862							
+	RajeshKhanna	4.00	62079							
+	RajeshMehta	7.00	48000							
+	RajeshMenon	4.00	73969							
+	RajeshNair	6.00	50175							
+	RajeshPatel	2.00	69472							
+	RajeshRastogi	2.00	76578							
+	RajeshReddy	7.00	64445							
+	RajeshSharma	2.00	48606							
+	RajeshSingh	6.00	72366							
+	RajeshThakur	4.00	59522							
+	RajeshVerma	2.00	54884							
+	RekhaAhuja	7.00	55646							
+	RekhaBanerjee	7.00	55616							
+	RekhaBose	2.00	54806							
+	RekhaChatterjee	4.00	53989							
+	RekhaIyer	6.00	50174							
+	RekhaJoshi	5.00	45339							
+	RekhaKapoor	2.00	49484							
+	RekhaKhanna	4.00	50172							
+	RekhaMalhotra	3.00	46847							
+	RekhaMehta	7.00	47079							
+	RekhaMenon	3.00	47648							
+	RekhaNair	6.00	47303							
+	RekhaPatel	3.00	49511							
+	RekhaSingh	6.00	54679							
+	RekhaThakur	2.00	57875							
+	RiaAhuja	8.00	47404							
+	RiaBose	4.00	56702							
+	RiaChatterjee	7.00	49853							
+	RiaGupta	5.00	66040							
+	RiaIyer	8.00	57363							
+	RiaJoshi	4.00	79767							
+	RiaKapoor	4.00	49183							
+	RiaKhanna	5.00	78477							
+	RiaMalhotra	4.00	65000							
+	RiaMehta	7.00	56051							
+	RiaMenon	2.00	50669							
+	RiaPatel	6.00	72225							
+	RiaRastogi	5.00	79722							
+	RiaReddy	3.00	71974							
+	RiaSharma	6.00	56602							
+	RiaThakur	5.00	46747							
+	RiaVerma	2.00	78231							
+	RohanAhuja	2.00	49282							
+	RohanBanerjee	6.00	59520							
+	RohanBose	8.00	46436							
+	RohanChatterjee	4.00	53774							
+	RohanIyer	8.00	70026							
+	RohanJoshi	8.00	75534							
+	RohanKhanna	8.00	60517							
+	RohanMalhotra	3.00	77756							
+	RohanMehta	6.00	65269							
+	RohanMenon	3.00	57742							
+	RohanNair	4.00	75365							
+	RohanRastogi	6.00	45628							
+	RohanReddy	4.00	50271							
+	RohanSingh	3.00	48801							
+	RohanVerma	6.00	46299							
+	SaanviAhuja	3.00	73060							
+	SaanviBanerjee	8.00	48765							
+	SaanviBose	6.00	77481							
+	SaanviIyer	5.00	51101							
+	SaanviJoshi	8.00	62380							
+	SaanviMalhotra	5.00	48996							
+	SaanviMenon	7.00	74783							
+	SaanviNair	6.00	48161							
+	SaanviRastogi	8.00	71064							
+	SaanviReddy	5.00	60682							
+	SaanviSharma	8.00	76177							
+	SaanviThakur	5.00	72162							
+	SaanviVerma	4.00	69695							
+	ShivamBanerjee	8.00	53029							
+	ShivamChatterjee	5.00	49918							
+	ShivamGupta	6.00	63973							
+	ShivamJoshi	8.00	46792							
+	ShivamKhanna	2.00	73436							
+	ShivamMehta	8.00	46007							
+	ShivamMenon	2.00	55506							
+	ShivamPatel	7.00	60597							
+	ShivamRastogi	4.00	69209							
+	ShivamReddy	6.00	75907							
+	ShivamSharma	5.00	71634							
+	ShivamSingh	3.00	51109							
+	ShivamVerma	7.00	54388							
+	SimranAhuja	7.00	72386							
+	SimranBanerjee	6.00	66048							
+	SimranBose	3.00	48003							
+	SimranChatterjee	3.00	64029							
+	SimranJoshi	8.00	56784							
+	SimranKhanna	8.00	75276							
+	SimranMehta	2.00	60021							
+	SimranMenon	7.00	78516							
+	SimranNair	3.00	54779							
+	SimranPatel	8.00	59469							
+	SimranRastogi	2.00	51099							
+	SimranReddy	8.00	52132							
+	SimranSharma	6.00	78573							
+	SimranSingh	4.00	59830							
+	SimranVerma	7.00	69294							
+	SnehaAhuja	6.00	64660							
+	SnehaBanerjee	4.00	73820							
+	SnehaJoshi	8.00	48573							
+	SnehaKapoor	6.00	48509							
+	SnehaMalhotra	3.00	52821							
+	SnehaMenon	5.00	55510							
+	SnehaNair	6.00	55821							
+	SnehaPatel	5.00	73671							
+	SnehaReddy	2.00	67685							
+	SnehaSharma	6.00	59701							
+	SnehaSingh	3.00	55433							
+	SnehaThakur	4.00	62090							
+	SnehaVerma	2.00	77243							
+	SunitaBose	5.00	47041							
+	SunitaChatterjee	5.00	60567							
+	SunitaIyer	5.00	76423							
+	SunitaKapoor	3.00	66678							
+	SunitaMalhotra	6.00	68534							
+	SunitaMenon	2.00	78497							
+	SunitaNair	8.00	46880							
+	SunitaPatel	4.00	75996							
+	SunitaRastogi	4.00	70633							
+	SunitaSharma	2.00	79766							
+	SunitaSingh	8.00	49980							
+	SunitaThakur	3.00	65361							
+	SunitaVerma	8.00	76495							
+	SwatiAhuja	4.00	59409							
+	SwatiBanerjee	7.00	71872							
+	SwatiBose	7.00	53364							
+	SwatiChatterjee	7.00	76556							
+	SwatiGupta	7.00	49833							
+	SwatiIyer	8.00	58739							
+	SwatiJoshi	5.00	71613							
+	SwatiKhanna	2.00	60400							
+	SwatiMenon	7.00	66449							
+	SwatiPatel	6.00	68809							
+	SwatiVerma	4.00	65494							
+	TanviAhuja	8.00	51193							
+	TanviBanerjee	2.00	52779							
+	TanviBose	8.00	69686							
+	TanviChatterjee	7.00	64678							
+	TanviGupta	7.00	53588							
+	TanviKhanna	7.00	65476							
+	TanviMenon	8.00	74076							
+	TanviNair	5.00	64647							
+	TanviPatel	8.00	50050							
+	TanviRastogi	4.00	55700							
+	TanviReddy	2.00	46897							
+	TanviSharma	6.00	76891							
+	TanviSingh	8.00	68089							
+	TanviThakur	6.00	64736							
+	VarunAhuja	8.00	60569							
+	VarunBanerjee	7.00	45433							
+	VarunBose	3.00	51973							
+	VarunIyer	6.00	57215							
+	VarunJoshi	6.00	64912							
+	VarunKhanna	6.00	51786							
+	VarunMalhotra	6.00	54015							
+	VarunMehta	7.00	66109							
+	VarunMenon	5.00	47134							
+	VarunNair	3.00	76102							
+	VarunPatel	4.00	55189							
+	VarunRastogi	5.00	59979							
+	VarunSharma	8.00	75108							
+	VarunSingh	5.00	73523							
+	VarunVerma	4.00	57912							
+	VikasAhuja	6.00	64301							
+	VikasBose	5.00	68962							
+	VikasIyer	6.00	47827							
+	VikasKapoor	3.00	79723							
+	VikasKhanna	4.00	49039							
+	VikasMalhotra	6.00	56925							
+	VikasNair	5.00	45434							
+	VikasPatel	6.00	74885							
+	VikasReddy	7.00	58340							
+	VikasSharma	6.00	49800							
+	VikasVerma	6.00	49406							
+	VivekAhuja	2.00	58325							
+	VivekBanerjee	5.00	52903							
+	VivekGupta	8.00	58548							
+	VivekIyer	4.00	68982							
+	VivekJoshi	8.00	47905							
+	VivekKhanna	8.00	57839							
+	VivekMalhotra	3.00	50376							
+	VivekMehta	8.00	68712							
+	VivekMenon	7.00	62141							
+	VivekPatel	4.00	48527							
+	VivekReddy	5.00	70500							
+	VivekSharma	6.00	48843							
+	VivekSingh	5.00	65481							
+	VivekThakur	5.00	62583							
+	VivekVerma	4.00	66663							
+	Grand Total	2822.00	34208613							
+sNair	5.00	45434							
+	VikasPatel	6.00	74885							
+	VikasReddy	7.00	58340							
+	VikasSharma	6.00	49800							
+	VikasVerma	6.00	49406							
+	VivekAhuja	2.00	58325							
+	VivekBanerjee	5.00	52903							
+	VivekGupta	8.00	58548							
+	VivekIyer	4.00	68982							
+	VivekJoshi	8.00	47905							
+	VivekKhanna	8.00	57839							
+	VivekMalhotra	3.00	50376							
+	VivekMehta	8.00	68712							
+	VivekMenon	7.00	62141							
+	VivekPatel	4.00	48527							
+	VivekReddy	5.00	70500							
+	VivekSharma	6.00	48843							
+	VivekSingh	5.00	65481							
+	VivekThakur	5.00	62583							
+	VivekVerma	4.00	66663							
+	Grand Total	2822.00	34208613							
 
-/ Answer 3 /
-------------------+--------------------+--------------------+-------------------+
-=INDEX(Sheet1!$A$2:$A$551,  MATCH(1, (Sheet1!$C$2:$C$551="IT")*(Sheet1!$E$2:$E$551=MAX(IF(Sheet1!$C$2:$C$551="IT", Sheet1!$E$2:$E$551))), 0))
-
-
-/ Answer 4 /
-------------------+--------------------+--------------------+-------------------+
-
-
-/ Answer 5 /
-------------------+--------------------+--------------------+-------------------+
-
-
-/ Answer 6 /
-------------------+--------------------+--------------------+-------------------+
-
-
-/ Answer 7 /
-------------------+--------------------+--------------------+-------------------+
-
-
-/ Answer 8 /
-------------------+--------------------+--------------------+-------------------+
-
-
-/ Answer 9 /
-------------------+--------------------+--------------------+-------------------+
-
-
-/ Answer 9 /
-------------------+--------------------+--------------------+-------------------+
 
 
 
 
+
+
+/>
