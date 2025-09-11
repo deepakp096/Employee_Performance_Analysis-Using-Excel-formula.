@@ -1,23 +1,24 @@
 // Below are the few question which i have attempted on this data, If you have any more insights, feel free to add up. Thanks for checking.//
 
+<
 
-+----------------------------+----------------------------------------------------------------------------------------+
-| Section                    | Question                                                                |
-+----------------------------+----------------------------------------------------------------------------------------+
-| 🔹 Employee & Compensation Analysis                                                                                |
-|                            | 1) Find the top 5 employees with the highest compensation (Salary + Bonus).           |
-|                            | 2) Which department has the highest average salary?                                   |
-|                            | 3) Return the employee who joined the earliest in the IT department.                  |
-|                            | 4) Find the Finance employee who has the lowest compensation in 2021.                 |
-+----------------------------+----------------------------------------------------------------------------------------+
-| 🔹 Sales Performance                                                                                               |
-|                            | 5) Which employee generated the highest total sales across all four quarters?         |
-|                            | 6) Find the department with the highest average sales per employee.                   |
-|                            | 7) Identify the top 3 employees with the largest growth between Q1 and Q4.            |
-+----------------------------+----------------------------------------------------------------------------------------+
-| 🔹 Training & Projects                                                                                            |
-|                            | 8) Which employee completed the maximum number of projects in 2022?                   |
-|                            | 9) Find the employee who received the lowest training hours but achieved              |
-|                            |  compensation above 90,000.                                                           |
-|                            | 10) Which department has the highest average training hours per employee?             |
-+----------------------------+----------------------------------------------------------------------------------------+
+1	What is the count of employees by region? (Pie chart / Bar chart)												
+2	What is the average salary by department?												
+3	Which 5 employees have the highest compensation? (Horizontal bar chart)												
+4	What is the total and average training hours by department? (Bar chart)												
+5	Which department has completed the most projects? (Bar chart)												
+6	How do total sales vary across Q1, Q2, Q3, and Q4?							NA					
+7	How many employees joined in each year?												
+8	Which department has the highest total sales? (Bar chart)												
+9	Is there a relationship between training hours and projects completed? (Scatter plot)												
+10 Do employees with higher compensation also achieve higher total sales? (Scatter plot)												
+11 Is there a relationship between an employee’s salary and the number of projects completed? (Scatter plot)												
+12 Do employees who received more training hours generate higher total sales? (Scatter plot / Bubble chart)												
+13 Do employees who joined earlier (more experience) have higher compensation? (Line/Scatter plot)												
+14 Is there a relationship between employee bonuses and projects completed? (Scatter plot)												
+15 Do departments with higher average salaries also generate higher sales? (Grouped bar chart / Scatter plot)												
+16 Do employees in certain regions earn more compensation compared to others for similar sales levels? (Box plot)												
+17 Do employees who perform well in Q1 also perform well in Q4? (Scatter plot)												
+
+
+/>
